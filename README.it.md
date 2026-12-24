@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/VibeyGirls-Fun-Girls-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/VibeyGirls-Fun-Girls-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**VibeyGirls** — Sparkle, dress up & play! The cutest games for girls
+**VibeyGirls** — Brilla, vestiti e gioca! I giochi più carini per ragazze
 
-[**⬇ Download VibeyGirls APK**](https://github.com/WireonwebLabs/VibeyGirls-Fun-Girls-Games/releases/download/v15/VibeyGirls-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/VibeyGirls-Fun-Girls-Games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/vibeygirls)
+[**⬇ Scarica VibeyGirls APK**](https://github.com/WireonwebLabs/VibeyGirls-Fun-Girls-Games/releases/download/v15/VibeyGirls-v15.apk) · [Tutte le versioni](https://github.com/WireonwebLabs/VibeyGirls-Fun-Girls-Games/releases) · [Sito web](https://wireonweblabs.netlify.app/app/vibeygirls)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="VibeyGirls banner" />
@@ -22,11 +22,11 @@
 
 ## Funzionalità
 
-- **Styling & Makeover Challenges:** Personalize characters using fun, interactive beauty and hairstyle customization tools.
-- **Casual Adventures:** Explore stylized virtual worlds, complete simple quests, and earn in-game rewards.
-- **Daily Creative Missions:** Take on fresh matching prompts and seasonal style challenges every day.
-- **Safe Exploration:** A structured, positive environment focused on fashion design, color matching, and storytelling.
-- **Visual Progression:** Collect rewards, unlock new themed accessories, and build a personalized design portfolio.
+- **Sfide di styling e restyling:** Personalizza i personaggi utilizzando strumenti divertenti e interattivi per personalizzare la bellezza e l'acconciatura.
+- **Avventure casuali:** Esplora mondi virtuali stilizzati, completa missioni semplici e guadagna ricompense di gioco.
+- **Missioni creative giornaliere:** Affronta ogni giorno nuovi suggerimenti di abbinamento e sfide di stile stagionali.
+- **Esplorazione sicura:** Un ambiente strutturato e positivo incentrato sul design della moda, sull'abbinamento dei colori e sulla narrazione.
+- **Progressione visiva:** Raccogli premi, sblocca nuovi accessori a tema e crea un portfolio di design personalizzato.
 
 ## Come installare
 
@@ -39,4 +39,4 @@
 
 Creato da [WireonwebLabs](https://wireonweblabs.netlify.app) · Supporto: wireonweblabs@gmail.com
 
-<sub>Parole chiave: vibeygirls, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Parole chiave: vibeygirls, casual e sportivo, giochi Android, giochi mobili, scaricare l'apk</sub>

@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/VibeyGirls-Fun-Girls-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/VibeyGirls-Fun-Girls-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**VibeyGirls** — Sparkle, dress up & play! The cutest games for girls
+**VibeyGirls** — 闪耀、装扮和玩耍！最可爱的女生游戏
 
-[**⬇ Download VibeyGirls APK**](https://github.com/WireonwebLabs/VibeyGirls-Fun-Girls-Games/releases/download/v15/VibeyGirls-v15.apk) · [全部版本](https://github.com/WireonwebLabs/VibeyGirls-Fun-Girls-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/vibeygirls)
+[**⬇ 下载 VibeyGirls APK**](https://github.com/WireonwebLabs/VibeyGirls-Fun-Girls-Games/releases/download/v15/VibeyGirls-v15.apk) · [全部版本](https://github.com/WireonwebLabs/VibeyGirls-Fun-Girls-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/vibeygirls)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="VibeyGirls banner" />
@@ -22,11 +22,11 @@
 
 ## 功能亮点
 
-- **Styling & Makeover Challenges:** Personalize characters using fun, interactive beauty and hairstyle customization tools.
-- **Casual Adventures:** Explore stylized virtual worlds, complete simple quests, and earn in-game rewards.
-- **Daily Creative Missions:** Take on fresh matching prompts and seasonal style challenges every day.
-- **Safe Exploration:** A structured, positive environment focused on fashion design, color matching, and storytelling.
-- **Visual Progression:** Collect rewards, unlock new themed accessories, and build a personalized design portfolio.
+- **造型与改造挑战:** 使用有趣、互动式的美容和发型定制工具，打造个性化角色。
+- **休闲冒险:** 探索风格化的虚拟世界，完成简单的任务，并获得游戏内奖励。
+- **每日创意任务:** 每天接受全新的搭配提示和季节性造型挑战。
+- **安全探索:** 一个有条理、积极向上的环境，专注于时尚设计、色彩搭配和故事讲述。
+- **视觉进度:** 收集奖励，解锁全新主题配饰，打造个性化设计作品集。
 
 ## 安装方法
 
@@ -39,4 +39,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: vibeygirls, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: vibeygirls, 休闲和运动, 安卓游戏, 手机游戏, apk下载</sub>
